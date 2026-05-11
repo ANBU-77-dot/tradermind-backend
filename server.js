@@ -9,9 +9,9 @@ app.use(cors({ origin: process.env.FRONTEND_URL || '*' }))
 app.use(express.json())
 
 app.get('/', (req, res) => {
-  res.json({ message: 'TraderMind API running' })
+  res.send('TraderMind API running')
 })
 
-app.listen(PORT, () => {
+app.listen(PORT, '0.0.0.0', () => {
   console.log(`TraderMind API running on port ${PORT}`)
 })
